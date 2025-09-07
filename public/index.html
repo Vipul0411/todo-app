@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>📝 My To-Do List</h1>
+      <p class="subtitle">Organize your tasks and stay productive</p>
+    </header>
+
+    <section id="new-todo">
+      <input id="title" placeholder="Add a new task..." />
+      <input id="desc" placeholder="Optional: add description" />
+      <button id="addBtn">➕ Add Task</button>
+    </section>
+
+    <section class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </section>
+
+    <section id="todos">
+      <!-- todos will appear here -->
+    </section>
+
+    <footer>
+      <p>✨ Built with Node.js + Express + Vanilla JS</p>
+    </footer>
+
+    <template id="todo-template">
+      <div class="todo">
+        <label class="checkbox-wrapper">
+          <input class="toggle" type="checkbox" />
+          <span class="checkmark"></span>
+        </label>
+        <div class="content">
+          <div class="title"></div>
+          <div class="description"></div>
+        </div>
+        <div class="actions">
+          <button class="edit">✏️</button>
+          <button class="delete">🗑️</button>
+        </div>
+      </div>
+    </template>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
